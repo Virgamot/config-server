@@ -1,9 +1,9 @@
 plugins {
     id 'java'
-    id 'org.springframework.boot' version '3.2.5'
-//    id 'org.springframework.boot' version '3.5.0'
-    id 'io.spring.dependency-management' version '1.1.5'
-//    id 'io.spring.dependency-management' version '1.1.7'
+//    id 'org.springframework.boot' version '3.2.5'
+    id 'org.springframework.boot' version '3.5.0'
+//    id 'io.spring.dependency-management' version '1.1.5'
+    id 'io.spring.dependency-management' version '1.1.7'
 }
 
 group = 'ru.javaops.cloudjava'
@@ -40,11 +40,10 @@ bootBuildImage {
     environment["BP_JVM_VERSION"] = "17.*"
     environment["BP_HEALTH_CHECKER_ENABLED"] = "true"
     buildpacks = ["urn:cnb:builder:paketo-buildpacks/java", "docker.io/paketobuildpacks/health-checker:1"]
-/*
+
     docker {
         host = "//./pipe/dockerDesktopLinuxEngine"
     }
-*/
 }
 
 tasks.named('test') {
